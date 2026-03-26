@@ -1,5 +1,4 @@
 ## Hello there
-#### General Kenobi
 
 - Working on: Games development
 - Learning: C++, Java, Python
